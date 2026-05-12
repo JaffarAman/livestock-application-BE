@@ -1,0 +1,429 @@
+{
+  "info": {
+    "_postman_id": "04512063-8d3c-42cf-aae7-2805cb4bf262",
+    "name": "Live_Stock",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52681303",
+    "_collection_link": "https://go.postman.co/collection/52681303-04512063-8d3c-42cf-aae7-2805cb4bf262?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "loginController",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"admin@gmail.com\",\r\n    \"password\": \"admin123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/auth",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "logout",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"zaiton ashraf IT Park\",\r\n    \"location\": \"mehmoodabad\"\r\n}"
+        },
+        "url": {
+          "raw": "localhost:3000/api/logout",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "logout"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "branch-create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"extra\",\r\n    \"location\": \"extra\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/branch-create",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "branch-create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get-branch",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/branch-get",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "branch-get"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "branch-update",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Zaiton ashraf IT Park\",\r\n    \"location\": \"mehmoodabad\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/branch-update/69e87cd40be01fb6b8055aab",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "branch-update",
+            "69e87cd40be01fb6b8055aab"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "branch-delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/branch-delete/69e87cd40be01fb6b8055aab",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "branch-delete",
+            "69e87cd40be01fb6b8055aab"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "manager-create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\": \"Adeel Ahmad Satti\",\r\n    \"email\": \"adeeladmad@gmail.com\",\r\n    \"password\": \"123456\",\r\n    \"role\": \"manager\",\r\n    \"branchId\": \"69e87cd40be01fb6b8055aab\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/create-user",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "create-user"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create-Batch",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"BatchNum\":\"001\",\r\n    \"TotalAnimals\":\"90\",\r\n    \"Category\":\"large\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/create-Batch",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "create-Batch"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update-Batch",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"BatchNum\": \"002\",\r\n    \"TotalAnimals\": \"120\",\r\n    \"Category\": \"small\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/update-Batch/69e8964c759b8a58bc093c4a",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "update-Batch",
+            "69e8964c759b8a58bc093c4a"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Allcoaion",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"batchId\": \"69e8ab77da0343ed5c1a2f5c\",\r\n    \"branchId\": \"69e87cd40be01fb6b8055aab\",\r\n    \"quantity\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/create-allocation",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "create-allocation"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete-allocation",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"batchId\": \"69e87f31fda2dfc1f8d07aa1\",\r\n    \"branchId\": \"69e87cd40be01fb6b8055aab\",\r\n    \"quantity\": 50\r\n}"
+        },
+        "url": {
+          "raw": "localhost:3000/api/delete-allocation/69e87fea64d9988246ff8f6e",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "delete-allocation",
+            "69e87fea64d9988246ff8f6e"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAdminStats",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/getAdminStats",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "getAdminStats"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "recive-bakre",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"receivedAnimals\": \"8\",\r\n    \"status\": \"Received\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/receive/69e8bb10dc3e9cd80408952a",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "receive",
+            "69e8bb10dc3e9cd80408952a"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "forget-password",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"hasanlodhi444@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/forgetPassword",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "forgetPassword"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Otp",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"otp\": \"232500\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/verifyOtp/hasanlodhi444@gmail.com",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "verifyOtp",
+            "hasanlodhi444@gmail.com"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "changePassword",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"newPassword\": \"1234567\",\r\n    \"confirmPassword\": \"1234567\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/api/changePassword/hasanlodhi444@gmail.com",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "changePassword",
+            "hasanlodhi444@gmail.com"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
